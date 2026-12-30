@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/question-mark.png" alt="Слухи — знак вопроса" width="220">
+  <img src="docs/question-mark-dark.png" alt="Слухи — знак вопроса" width="220">
 </p>
 
 # Слухи (Echo and Companion)
@@ -163,7 +163,7 @@ src/main/resources/
   assets/                   — модель и текстура спутника
   pack.mcmeta               — метаданные ресурсов
 docs/
-  question-mark.png         — значок-обложка для README
+  question-mark-dark.png    — значок-обложка для README
 ```
 
 ## Лицензия
