@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/question-mark.png" alt="Слухи — знак вопроса" width="220">
+</p>
+
 # Слухи (Echo and Companion)
 
 Мод для **Minecraft 1.20.1 (Forge 47+)** про спутника, который помнит поступки игрока, слышит слухи мира и постепенно раскрывает странную тайну.
@@ -158,6 +162,8 @@ src/main/resources/
   META-INF/mods.toml        — описание мода для Forge
   assets/                   — модель и текстура спутника
   pack.mcmeta               — метаданные ресурсов
+docs/
+  question-mark.png         — значок-обложка для README
 ```
 
 ## Лицензия
